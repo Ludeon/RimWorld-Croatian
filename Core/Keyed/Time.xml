@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: d -->
+  <LetterDay>d</LetterDay>
+  <!-- EN: h -->
+  <LetterHour>h</LetterHour>
+  <!-- EN: m -->
+  <LetterMinute>m</LetterMinute>
+  <!-- EN: s -->
+  <LetterSecond>s</LetterSecond>
+  <!-- EN: y -->
+  <LetterYear>TODO</LetterYear>
+  
+  <!-- EN: AM -->
+  <AM>TODO</AM>
+  <!-- EN: PM -->
+  <PM>TODO</PM>
+
+  <!-- EN: days -->
+  <DaysLower>dana</DaysLower>
+  <!-- EN: hours -->
+  <HoursLower>TODO</HoursLower>
+  <!-- EN: seconds -->
+  <SecondsLower>sekundi</SecondsLower>
+
+  <!-- EN: spring -->
+  <SeasonSpring>proljeće</SeasonSpring>
+  <!-- EN: summer -->
+  <SeasonSummer>ljeto</SeasonSummer>
+  <!-- EN: fall -->
+  <SeasonFall>jesen</SeasonFall>
+  <!-- EN: winter -->
+  <SeasonWinter>zima</SeasonWinter>
+  <!-- EN: permanent summer -->
+  <SeasonPermanentSummer>trajno ljeto</SeasonPermanentSummer>
+  <!-- EN: permanent winter -->
+  <SeasonPermanentWinter>trajna zima</SeasonPermanentWinter>
+
+  <!-- EN: Aprimay -->
+  <QuadrumAprimay>Ožujak</QuadrumAprimay>
+  <!-- EN: Jugust -->
+  <QuadrumJugust>Lipanj</QuadrumJugust>
+  <!-- EN: Septober -->
+  <QuadrumSeptober>Rujan</QuadrumSeptober>
+  <!-- EN: Decembary -->
+  <QuadrumDecembary>Prosinac</QuadrumDecembary>
+
+  <!-- EN: Apr -->
+  <QuadrumAprimay_Short>TODO</QuadrumAprimay_Short>
+  <!-- EN: Jug -->
+  <QuadrumJugust_Short>TODO</QuadrumJugust_Short>
+  <!-- EN: Sep -->
+  <QuadrumSeptober_Short>TODO</QuadrumSeptober_Short>
+  <!-- EN: Dec -->
+  <QuadrumDecembary_Short>TODO</QuadrumDecembary_Short>
+  
+  <!-- EN: Born: {0} -->
+  <Born>Rođen: {0}</Born>
+  <!-- EN: Chronological age: {0} years, {1} quadrums, {2} days -->
+  <AgeChronological>Kronološka dob: {0} godina, {1} mjeseci, {2} dana</AgeChronological>
+  <!-- EN: Biological age: {0} years, {1} quadrums, {2} days -->
+  <AgeBiological>Biološka dob: {0} godina, {1} mjeseci, {2} dana</AgeBiological>
+
+  <!-- Date periods -->
+  <!-- EN: 1 year -->
+  <Period1Year>1 godina</Period1Year>
+  <!-- EN: {0} years -->
+  <PeriodYears>{0} godina</PeriodYears>
+  <!-- EN: 1 quadrum -->
+  <Period1Quadrum>1 mjesec</Period1Quadrum>
+  <!-- EN: {0} quadrums -->
+  <PeriodQuadrums>{0} mjeseca</PeriodQuadrums>
+  <!-- EN: 1 day -->
+  <Period1Day>1 dan</Period1Day>
+  <!-- EN: {0} days -->
+  <PeriodDays>{0} dana</PeriodDays>
+  <!-- EN: 1 hour -->
+  <Period1Hour>1 sat</Period1Hour>
+  <!-- EN: {0} hours -->
+  <PeriodHours>{0} sati</PeriodHours>
+  <!-- EN: 1 second -->
+  <Period1Second>TODO</Period1Second>
+  <!-- EN: {0} seconds -->
+  <PeriodSeconds>TODO</PeriodSeconds>
+
+  <!-- Misc -->
+  <!-- EN: Started -->
+  <Started>Započelo</Started>
+  <!-- EN: Lasted -->
+  <Lasted>Trajalo</Lasted>
+  <!-- EN: occurred {0} ago -->
+  <OccurredTimeAgo>dogodilo prije {0}</OccurredTimeAgo>
+  <!-- EN: {0} ago -->
+  <TimeAgo>TODO</TimeAgo>
+  
+</LanguageData>
