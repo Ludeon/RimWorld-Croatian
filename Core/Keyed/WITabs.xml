@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- WITab titles -->
+  <!-- EN: Terrain -->
+  <TabTerrain>Teren</TabTerrain>
+  <!-- EN: Planet -->
+  <TabPlanet>Planet</TabPlanet>
+  <!-- EN: Feeding -->
+  <TabCaravanFeeding>TODO</TabCaravanFeeding>
+  <!-- EN: Social -->
+  <TabCaravanSocial>Društvenost</TabCaravanSocial>
+  <!-- EN: Health -->
+  <TabCaravanHealth>Zdravlje</TabCaravanHealth>
+  <!-- EN: Needs -->
+  <TabCaravanNeeds>Potrebe</TabCaravanNeeds>
+  <!-- EN: Gear -->
+  <TabCaravanGear>Oprema</TabCaravanGear>
+  <!-- EN: Items -->
+  <TabCaravanItems>Predmeti</TabCaravanItems>
+  
+  <!-- Misc -->
+  <!-- EN: Abandon {{0}}x {0} -->
+  <AbandonSliderText>Napusti {{0}}x {0}</AbandonSliderText>
+  <!-- EN: Do you really want to abandon {0}?\n\nAbandoned items vanish and can never be recovered. -->
+  <ConfirmAbandonItemDialog>Da li zbilja želite napustiti {0}?\n\nNapuštene stvari nestaju i nikad se ne mogu povratiti.</ConfirmAbandonItemDialog>
+  <!-- EN: Abandon -->
+  <AbandonTip>Napusti</AbandonTip>
+  <!-- EN: Banish -->
+  <BanishTip>Protjeraj</BanishTip>
+  <!-- EN: Abandon specific count -->
+  <AbandonSpecificCountTip>Napusti određeni broj</AbandonSpecificCountTip>
+  <!-- EN: Abandon (all) -->
+  <AbandonAllTip>Napusti (sve)</AbandonAllTip>
+  <!-- EN: Abandoned items vanish and can never be recovered. -->
+  <AbandonItemTipExtraText>Napuštene stvari nestaju i nikad se ne mogu povratiti.</AbandonItemTipExtraText>
+  <!-- EN: {1_labelShort} will most likely die. -->
+  <BanishTipWillDie>{0} će najvjerojatnije umrijeti.</BanishTipWillDie>
+  
+  <!-- Caravan inspect -->
+  <!-- EN: Colonists -->
+  <CaravanColonists>Kolonisti</CaravanColonists>
+  <!-- EN: Prisoners and animals -->
+  <CaravanPrisonersAndAnimals>Zatvorenici i životinje</CaravanPrisonersAndAnimals>
+  <!-- EN: Inventory -->
+  <CaravanItems>Inventar</CaravanItems>
+  <!-- EN: Click to open a tab with more details. -->
+  <OpenSpecificTabButtonTip>Kliknite da bi otvorili karticu s više pojedinosti.</OpenSpecificTabButtonTip>
+  <!-- EN: Prisoners -->
+  <CaravanPrisoners>Zatvorenici</CaravanPrisoners>
+  <!-- EN: Equippable items -->
+  <CaravanWeaponsAndApparel>Inventar</CaravanWeaponsAndApparel>
+  <!-- EN: None capable -->
+  <NoneCapable>Nitko nije sposoban</NoneCapable>
+  <!-- EN: Caravan not moving -->
+  <GainingJoyBecauseCaravanNotMoving>TODO</GainingJoyBecauseCaravanNotMoving>
+  
+  <!-- Caravan gear -->
+  <!-- EN: Drag to rearrange. -->
+  <DragToRearrange>Povucite za preuređivanje.</DragToRearrange>
+
+  <!-- Caravan items -->
+  <!-- EN: Assign drug policies -->
+  <AssignDrugPolicies>TODO</AssignDrugPolicies>
+
+  <!-- Caravan health -->
+  <!-- EN: Whether this person or animal should be carried by other caravan members when sick.\n\nCarried caravan members can rest even if the caravan is moving, but they slow it down. -->
+  <BeCarriedIfSickTip>TODO</BeCarriedIfSickTip>
+  
+  <!-- Planet -->
+  <!-- EN: Seed -->
+  <PlanetSeed>Seed</PlanetSeed>
+  <!-- EN: Coverage -->
+  <PlanetCoverageShort>Pokrivenost</PlanetCoverageShort>
+
+</LanguageData>
